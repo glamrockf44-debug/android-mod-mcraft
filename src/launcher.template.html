@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>AZ-01 ANDROID OS + mcraft.fun</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #031418; color: #eefcfd; font-family: monospace, sans-serif; }
+  #bar { height: 30px; display: flex; align-items: center; gap: 10px; padding: 0 10px; background: #062a30; border-bottom: 1px solid #2ee6d6; font-size: 13px; }
+  #hex { width: 14px; height: 16px; background: linear-gradient(160deg, #fff, #9ff5ec 55%, #14b8c8); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+  #status { color: #9ff5ec; }
+  iframe { border: 0; width: 100%; height: calc(100% - 31px); display: block; }
+</style>
+</head>
+<body>
+<!--
+  AZ-01 ANDROID OS no-hosting launcher.
+  mcraft.fun has a built-in option (?parentFrameMods=1) that asks the page around it for mods.
+  This page answers with the AZ-01 mod, which is already inside this file. Nothing is uploaded anywhere.
+  The mod only runs while you play through this page (it is not saved into mcraft.fun).
+-->
+<div id="bar"><div id="hex"></div><b>AZ-01 ANDROID OS</b><span id="status">loading mod...</span></div>
+<iframe id="game" allow="fullscreen; pointer-lock; autoplay; clipboard-read; clipboard-write; gamepad" src="about:blank"></iframe>
+<script type="text/plain" id="android-code">
+__CODE__
+</script>
+<script>
+(async () => {
+  const status = document.getElementById('status')
+  let code = document.getElementById('android-code').textContent
+  if (!code || code.trim().length < 50) {
+    try { code = await (await fetch('azrael.android/mainUnstable.js')).text() } catch (e) { code = '' }
+  }
+  if (!code) { status.textContent = 'Could not find the AZ-01 code inside this file.'; return }
+  const mod = { name: 'azrael.android', version: '__VERSION__', enabled: true, description: 'AZ-01 ANDROID OS', scriptMainUnstable: code }
+  window.addEventListener('message', (event) => {
+    if (event.data && event.data.type === 'mwc:modsRequest' && event.source) {
+      event.source.postMessage({ type: 'mwc:modsResponse', mods: [mod] }, '*')
+      status.textContent = 'AZ-01 loaded! Start a world, then press K or type "android on" in chat.'
+    }
+  })
+  document.getElementById('game').src = 'https://mcraft.fun/?parentFrameMods=1'
+  status.textContent = 'starting mcraft.fun...'
+})()
+</script>
+</body>
+</html>

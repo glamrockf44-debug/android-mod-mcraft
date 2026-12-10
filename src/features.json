@@ -1,0 +1,770 @@
+[
+{
+"id": "hud_visor",
+"cat": "HUD",
+"name": "Visor frame",
+"desc": "Teal visor edges, scan lines and corner brackets around your screen."
+},
+{
+"id": "hud_power",
+"cat": "HUD",
+"name": "Power bar",
+"desc": "Battery % with a live charging or draining rate."
+},
+{
+"id": "hud_integrity",
+"cat": "HUD",
+"name": "Integrity bar",
+"desc": "Your health, shown android-style."
+},
+{
+"id": "hud_fuel",
+"cat": "HUD",
+"name": "Fuel bar",
+"desc": "Your hunger, shown android-style."
+},
+{
+"id": "hud_pos",
+"cat": "HUD",
+"name": "Position readout",
+"desc": "Your X Y Z coordinates."
+},
+{
+"id": "hud_compass",
+"cat": "HUD",
+"name": "Compass strip",
+"desc": "A sliding compass at the top with a needle and degrees."
+},
+{
+"id": "hud_facing",
+"cat": "HUD",
+"name": "Facing readout",
+"desc": "Which way you are looking (N, NE, E...)."
+},
+{
+"id": "hud_biome",
+"cat": "HUD",
+"name": "Biome readout",
+"desc": "The biome you are standing in."
+},
+{
+"id": "hud_time",
+"cat": "HUD",
+"name": "Game clock",
+"desc": "Game time plus DAY / DUSK / NIGHT / DAWN."
+},
+{
+"id": "hud_lifeforms",
+"cat": "HUD",
+"name": "Lifeform counter",
+"desc": "How many mobs are near you; turns yellow when one is hostile."
+},
+{
+"id": "hud_target",
+"cat": "HUD",
+"name": "Target readout",
+"desc": "The block or mob under your crosshair and how far away it is."
+},
+{
+"id": "hud_chips",
+"cat": "HUD",
+"name": "Status chips",
+"desc": "Little tags for NIGHT VISION, BOOST, SCAN, ECO, GLIDE and LOW POWER."
+},
+{
+"id": "hud_speed",
+"cat": "HUD",
+"name": "Speedometer",
+"desc": "How fast you are moving, in blocks per second."
+},
+{
+"id": "hud_depth",
+"cat": "HUD",
+"name": "Depth meter",
+"desc": "How far above or below sea level (Y 63) you are."
+},
+{
+"id": "hud_light",
+"cat": "HUD",
+"name": "Light-level readout",
+"desc": "Sky light and block light where you stand (0-15)."
+},
+{
+"id": "hud_dimension",
+"cat": "HUD",
+"name": "Dimension readout",
+"desc": "Overworld, Nether or End."
+},
+{
+"id": "hud_session",
+"cat": "HUD",
+"name": "Session timer",
+"desc": "How long you have been playing this session."
+},
+{
+"id": "hud_realclock",
+"cat": "HUD",
+"name": "Real-world clock",
+"desc": "The real time on your computer (off at first; turn it on in Settings)."
+},
+{
+"id": "hud_fps",
+"cat": "HUD",
+"name": "FPS counter",
+"desc": "Frames per second (off at first; turn it on in Settings)."
+},
+{
+"id": "hud_beacon",
+"cat": "HUD",
+"name": "Waypoint beacon",
+"desc": "An arrow and distance to the waypoint you picked."
+},
+{
+"id": "hud_fallwarn",
+"cat": "HUD",
+"name": "Fall-height warning",
+"desc": "Flashes \"FALL 7m\" when you are dropping more than 4 blocks."
+},
+{
+"id": "hud_emote",
+"cat": "HUD",
+"name": "Visor emote face",
+"desc": "A little face on your visor, like (^_^) or (-_-) zZ."
+},
+{
+"id": "hud_log",
+"cat": "HUD",
+"name": "Message log",
+"desc": "AZ-01 messages stack up in the corner and fade away."
+},
+{
+"id": "hud_sysbtn",
+"cat": "HUD",
+"name": "SYSTEM MANAGER button",
+"desc": "A button on screen that opens the android desktop."
+},
+{
+"id": "hud_offline",
+"cat": "HUD",
+"name": "Offline screen",
+"desc": "\"AZ-01 OFFLINE - press K to boot\" with power and recharge status."
+},
+{
+"id": "hud_scale",
+"cat": "HUD",
+"name": "HUD size",
+"desc": "Make the HUD small, normal or large."
+},
+{
+"id": "hud_opacity",
+"cat": "HUD",
+"name": "HUD see-through level",
+"desc": "Make the HUD more or less see-through."
+},
+{
+"id": "pwr_rest",
+"cat": "Power",
+"name": "Rest charging",
+"desc": "Standing still charges +0.5% a second."
+},
+{
+"id": "pwr_sun",
+"cat": "Power",
+"name": "Solar charging",
+"desc": "Daytime under open sky adds +0.8% a second."
+},
+{
+"id": "pwr_drain",
+"cat": "Power",
+"name": "Power drain",
+"desc": "Walking, night vision, boost and glide use power."
+},
+{
+"id": "pwr_warn20",
+"cat": "Power",
+"name": "20% warning",
+"desc": "\"Power at 20%. Seek sunlight.\""
+},
+{
+"id": "pwr_crit10",
+"cat": "Power",
+"name": "10% critical alert",
+"desc": "\"Power critical. Non-essential systems going quiet.\""
+},
+{
+"id": "pwr_auto5",
+"cat": "Power",
+"name": "5% auto-saver",
+"desc": "Turns off boost, night vision and glide at 5%."
+},
+{
+"id": "pwr_glitch",
+"cat": "Power",
+"name": "Low-power glitch",
+"desc": "The HUD shakes and tears below 20%."
+},
+{
+"id": "pwr_shutdown0",
+"cat": "Power",
+"name": "Shutdown at 0%",
+"desc": "At 0% AZ-01 shuts down and you freeze."
+},
+{
+"id": "pwr_offcharge",
+"cat": "Power",
+"name": "Offline solar recharge",
+"desc": "While off, sunlight slowly recharges you (+0.6% a second)."
+},
+{
+"id": "pwr_autoboot15",
+"cat": "Power",
+"name": "Auto-boot at 15%",
+"desc": "After an empty-battery shutdown, AZ-01 wakes up by itself at 15%."
+},
+{
+"id": "pwr_reserve",
+"cat": "Power",
+"name": "Emergency reserve",
+"desc": "Press K under 5% and AZ-01 boots on its reserve, so you are never stuck."
+},
+{
+"id": "pwr_eco",
+"cat": "Power",
+"name": "Eco mode",
+"desc": "Halves all power use."
+},
+{
+"id": "pwr_graph",
+"cat": "Power",
+"name": "Power graph",
+"desc": "A live graph of your power in the Power Manager app."
+},
+{
+"id": "pwr_eta",
+"cat": "Power",
+"name": "Time to full / empty",
+"desc": "Shows how long until your battery is full or empty."
+},
+{
+"id": "pwr_persist",
+"cat": "Power",
+"name": "Power memory",
+"desc": "Your power level is saved between sessions."
+},
+{
+"id": "mv_freeze",
+"cat": "Movement",
+"name": "Frozen when off",
+"desc": "When AZ-01 is off you cannot walk (you can still look around)."
+},
+{
+"id": "mv_nojump",
+"cat": "Movement",
+"name": "No jump, sneak or sprint when off",
+"desc": "Space, Shift and Ctrl are locked too while off."
+},
+{
+"id": "mv_nofly",
+"cat": "Movement",
+"name": "No flying when off",
+"desc": "Creative flying is held in place while off."
+},
+{
+"id": "mv_freezetoggle",
+"cat": "Movement",
+"name": "Freeze switch",
+"desc": "\"Freeze when offline\" ON/OFF in System Manager > Settings."
+},
+{
+"id": "mv_boostspeed",
+"cat": "Movement",
+"name": "Boost speed",
+"desc": "About 50% faster running in boost mode."
+},
+{
+"id": "mv_boostjump",
+"cat": "Movement",
+"name": "Boost jump",
+"desc": "About twice as high jumps in boost mode."
+},
+{
+"id": "mv_jumpmeter",
+"cat": "Movement",
+"name": "Jump meter",
+"desc": "Measures how high your last jump was."
+},
+{
+"id": "mv_odometer",
+"cat": "Movement",
+"name": "Odometer",
+"desc": "Counts how many meters you have walked."
+},
+{
+"id": "mv_glide",
+"cat": "Movement",
+"name": "Glide mode",
+"desc": "Slows your fall so you float down gently."
+},
+{
+"id": "mv_desktopstop",
+"cat": "Movement",
+"name": "Hands-off while on desktop",
+"desc": "Your player stops while System Manager is open."
+},
+{
+"id": "ab_nv",
+"cat": "Abilities",
+"name": "Night vision",
+"desc": "Makes the screen much brighter at night (N)."
+},
+{
+"id": "ab_scan",
+"cat": "Abilities",
+"name": "Scan pulse",
+"desc": "Visor rings and an ore report (P)."
+},
+{
+"id": "ab_diag",
+"cat": "Abilities",
+"name": "Diagnostics panel",
+"desc": "A full system report on the HUD (O)."
+},
+{
+"id": "ab_voice",
+"cat": "Abilities",
+"name": "Voice output",
+"desc": "AZ-01 can talk out loud with your browser voice."
+},
+{
+"id": "ab_snapshot",
+"cat": "Abilities",
+"name": "Snapshot hotkey",
+"desc": "Y saves a picture of the 3D view and keeps a thumbnail in Files."
+},
+{
+"id": "ab_waypoint",
+"cat": "Abilities",
+"name": "Waypoints",
+"desc": "Save spots with names and find them again."
+},
+{
+"id": "ab_home",
+"cat": "Abilities",
+"name": "Home point",
+"desc": "\"android sethome\" then \"android home\" points you back."
+},
+{
+"id": "ab_copy",
+"cat": "Abilities",
+"name": "Copy coordinates",
+"desc": "\"android copy\" puts your X Y Z on the clipboard."
+},
+{
+"id": "ab_emote",
+"cat": "Abilities",
+"name": "Emote commands",
+"desc": "\"android emote happy / wow / love / cool / sleepy / sad / wink\"."
+},
+{
+"id": "ab_visor",
+"cat": "Abilities",
+"name": "Visor up / down",
+"desc": "\"android visor off\" hides the HUD, \"android visor on\" brings it back."
+},
+{
+"id": "sc_ores",
+"cat": "Scanner",
+"name": "Ore finder",
+"desc": "Finds diamond, gold, iron, emerald and more nearby."
+},
+{
+"id": "sc_highlight",
+"cat": "Scanner",
+"name": "3D ore glow",
+"desc": "Found ores glow through walls for 12 seconds."
+},
+{
+"id": "sc_logs",
+"cat": "Scanner",
+"name": "Wood finder",
+"desc": "If there are few ores, it finds trees instead."
+},
+{
+"id": "sc_cooldown",
+"cat": "Scanner",
+"name": "Scanner cooldown",
+"desc": "3 seconds between pulses so it stays light."
+},
+{
+"id": "sc_radius",
+"cat": "Scanner",
+"name": "Scan range",
+"desc": "Pick 8, 16 or 24 blocks."
+},
+{
+"id": "sc_history",
+"cat": "Scanner",
+"name": "Scan history",
+"desc": "Every scan is saved in the Scanner app and Files."
+},
+{
+"id": "sc_lifeforms",
+"cat": "Scanner",
+"name": "Lifeform scan",
+"desc": "Lists mobs around you with distances."
+},
+{
+"id": "sc_glowtoggle",
+"cat": "Scanner",
+"name": "3D glow switch",
+"desc": "Turn the 3D glow off for slow computers."
+},
+{
+"id": "app_desktop",
+"cat": "Desktop apps",
+"name": "Android desktop",
+"desc": "Wallpaper, app icons, taskbar with clock and power, and a start menu."
+},
+{
+"id": "app_windows",
+"cat": "Desktop apps",
+"name": "Draggable windows",
+"desc": "Apps open in windows you can drag, focus, shrink and close."
+},
+{
+"id": "app_settings",
+"cat": "Desktop apps",
+"name": "Settings app",
+"desc": "Switches for HUD parts, freeze, voice, themes and more."
+},
+{
+"id": "app_diag",
+"cat": "Desktop apps",
+"name": "Diagnostics app",
+"desc": "Live system report and a self-test button."
+},
+{
+"id": "app_power",
+"cat": "Desktop apps",
+"name": "Power Manager app",
+"desc": "Battery, graph, eco mode, boot and shut down."
+},
+{
+"id": "app_map",
+"cat": "Desktop apps",
+"name": "Map app",
+"desc": "Top-down map with your trail, waypoints and a coordinates log."
+},
+{
+"id": "app_scanner",
+"cat": "Desktop apps",
+"name": "Scanner app",
+"desc": "Pulse button, range picker and scan history."
+},
+{
+"id": "app_notes",
+"cat": "Desktop apps",
+"name": "Notes app",
+"desc": "Type notes; they are saved on this computer."
+},
+{
+"id": "app_calc",
+"cat": "Desktop apps",
+"name": "Calculator app",
+"desc": "Add, subtract, multiply, divide, brackets and %."
+},
+{
+"id": "app_paint",
+"cat": "Desktop apps",
+"name": "Paint app",
+"desc": "Draw with colors and brush sizes; save to Files."
+},
+{
+"id": "app_music",
+"cat": "Desktop apps",
+"name": "Music Box app",
+"desc": "Play notes and made-up tunes with generated beeps."
+},
+{
+"id": "app_terminal",
+"cat": "Desktop apps",
+"name": "Terminal app",
+"desc": "Type android commands and terminal commands."
+},
+{
+"id": "app_ach",
+"cat": "Desktop apps",
+"name": "Achievements app",
+"desc": "See which achievements you have unlocked."
+},
+{
+"id": "app_clock",
+"cat": "Desktop apps",
+"name": "Clock app",
+"desc": "Clock, stopwatch with laps, and a countdown timer."
+},
+{
+"id": "app_moblog",
+"cat": "Desktop apps",
+"name": "Mob Log app",
+"desc": "Every kind of mob you have seen, how many and how close."
+},
+{
+"id": "app_inventory",
+"cat": "Desktop apps",
+"name": "Inventory Peek app",
+"desc": "What you are holding and carrying."
+},
+{
+"id": "app_files",
+"cat": "Desktop apps",
+"name": "File Explorer app",
+"desc": "Saved scans, coordinates, sketches, snapshots and notes."
+},
+{
+"id": "app_snake",
+"cat": "Desktop apps",
+"name": "Snake minigame",
+"desc": "Eat the dots and grow; Space pauses; best score is saved."
+},
+{
+"id": "app_puzzle",
+"cat": "Desktop apps",
+"name": "Tile Puzzle minigame",
+"desc": "Slide the tiles back into order 1-8."
+},
+{
+"id": "app_keys",
+"cat": "Desktop apps",
+"name": "Keys app",
+"desc": "Every key and chat command on one page."
+},
+{
+"id": "app_about",
+"cat": "Desktop apps",
+"name": "About app",
+"desc": "Version, feature count and credits."
+},
+{
+"id": "set_persist",
+"cat": "Settings",
+"name": "Saved settings",
+"desc": "Every setting is remembered next time."
+},
+{
+"id": "set_effects",
+"cat": "Settings",
+"name": "Effects switch",
+"desc": "Turn scan lines, sweep and glitch effects off for slow computers."
+},
+{
+"id": "set_hudparts",
+"cat": "Settings",
+"name": "HUD part switches",
+"desc": "Show or hide each HUD part one by one."
+},
+{
+"id": "set_idle",
+"cat": "Settings",
+"name": "Chatty mode switch",
+"desc": "Turn AZ-01's idle chatter on or off."
+},
+{
+"id": "set_clock24",
+"cat": "Settings",
+"name": "12 / 24-hour clock",
+"desc": "Pick how clocks show the time."
+},
+{
+"id": "set_wallpaper",
+"cat": "Settings",
+"name": "Desktop wallpapers",
+"desc": "Four wallpapers: Hex, Waves, Grid, Night."
+},
+{
+"id": "set_reset",
+"cat": "Settings",
+"name": "Reset settings",
+"desc": "Put every setting back to normal."
+},
+{
+"id": "vl_idle",
+"cat": "Voice lines",
+"name": "Idle chatter",
+"desc": "Little lines now and then, like \"All systems nominal.\""
+},
+{
+"id": "vl_sunrise",
+"cat": "Voice lines",
+"name": "Sunrise message",
+"desc": "\"Sunrise detected. Solar panels warming up.\""
+},
+{
+"id": "vl_sunset",
+"cat": "Voice lines",
+"name": "Sunset message",
+"desc": "Tells you the sun is going down."
+},
+{
+"id": "vl_biome",
+"cat": "Voice lines",
+"name": "Biome announcer",
+"desc": "\"Entering Desert.\""
+},
+{
+"id": "vl_rain",
+"cat": "Voice lines",
+"name": "Rain report",
+"desc": "Tells you when rain starts and stops."
+},
+{
+"id": "vl_depth",
+"cat": "Voice lines",
+"name": "Depth and height records",
+"desc": "New lowest and highest Y records."
+},
+{
+"id": "vl_milestone",
+"cat": "Voice lines",
+"name": "Distance milestones",
+"desc": "A line every 500 m you walk."
+},
+{
+"id": "vl_joke",
+"cat": "Voice lines",
+"name": "Jokes",
+"desc": "\"android joke\" tells an original robot joke."
+},
+{
+"id": "vl_fact",
+"cat": "Voice lines",
+"name": "Fun facts",
+"desc": "\"android fact\" tells a fun fact."
+},
+{
+"id": "vl_welcome",
+"cat": "Voice lines",
+"name": "Welcome back",
+"desc": "Says hello and how long you were away."
+},
+{
+"id": "vl_alerts",
+"cat": "Voice lines",
+"name": "Health, hunger and mob alerts",
+"desc": "Warns about low integrity, low fuel and hostile mobs."
+},
+{
+"id": "ach_system",
+"cat": "Achievements",
+"name": "Achievement tracker",
+"desc": "20 achievements, saved on this computer."
+},
+{
+"id": "ach_toast",
+"cat": "Achievements",
+"name": "Unlock pop-up",
+"desc": "A pop-up and a voice line when you unlock one."
+},
+{
+"id": "ach_progress",
+"cat": "Achievements",
+"name": "Achievement progress",
+"desc": "Shows how many of the 20 you have."
+},
+{
+"id": "th_teal",
+"cat": "Cosmetic themes",
+"name": "Teal theme",
+"desc": "The classic AZ-01 white and teal."
+},
+{
+"id": "th_arctic",
+"cat": "Cosmetic themes",
+"name": "Arctic theme",
+"desc": "Icy pale blue."
+},
+{
+"id": "th_sunset",
+"cat": "Cosmetic themes",
+"name": "Sunset theme",
+"desc": "Warm orange."
+},
+{
+"id": "th_mint",
+"cat": "Cosmetic themes",
+"name": "Mint theme",
+"desc": "Fresh green."
+},
+{
+"id": "th_violet",
+"cat": "Cosmetic themes",
+"name": "Violet theme",
+"desc": "Purple glow."
+},
+{
+"id": "th_mono",
+"cat": "Cosmetic themes",
+"name": "Mono theme",
+"desc": "Black and white."
+},
+{
+"id": "qol_firstboot",
+"cat": "Quality of life",
+"name": "First-time auto-boot",
+"desc": "A brand-new install boots by itself so nobody gets stuck."
+},
+{
+"id": "qol_keyhelp",
+"cat": "Quality of life",
+"name": "Key help",
+"desc": "\"android keys\" lists every key."
+},
+{
+"id": "qol_notesexport",
+"cat": "Quality of life",
+"name": "Notes download",
+"desc": "Save your notes as a .txt file."
+},
+{
+"id": "qol_trail",
+"cat": "Quality of life",
+"name": "Breadcrumb trail",
+"desc": "Remembers your path; see it on the Map and follow it back."
+},
+{
+"id": "qol_standby",
+"cat": "Quality of life",
+"name": "Standby dimming",
+"desc": "After 2 minutes of doing nothing, the HUD dims until you move."
+},
+{
+"id": "qol_lostspot",
+"cat": "Quality of life",
+"name": "Lost-spot marker",
+"desc": "When you respawn, the spot you were at is saved as a waypoint."
+},
+{
+"id": "qol_local",
+"cat": "Quality of life",
+"name": "Local-only commands",
+"desc": "android commands never go to the server or other players."
+},
+{
+"id": "qol_esc",
+"cat": "Quality of life",
+"name": "Esc closes System Manager",
+"desc": "Esc (or BACK TO GAME) takes you straight back to the game."
+},
+{
+"id": "qol_cmdhistory",
+"cat": "Quality of life",
+"name": "Command history",
+"desc": "Up and Down arrows in the Terminal repeat old commands."
+},
+{
+"id": "qol_selftest",
+"cat": "Quality of life",
+"name": "Self-test",
+"desc": "\"android selftest\" checks every feature and reports."
+}
+]
