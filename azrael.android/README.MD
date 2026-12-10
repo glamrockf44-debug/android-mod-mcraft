@@ -1,1 +1,1 @@
-AZ-01 ANDROID OS - become a friendly white-and-teal android with a visor HUD. Press K or type `android on` in chat. `android help` lists everything.
+AZ-01 ANDROID OS 2.0 - become a friendly white-and-teal android with a visor HUD and a SYSTEM MANAGER desktop with 19 apps. 128 features. AZ-01 boots by itself the first time; K = on/off (you cannot walk while it is off), L = SYSTEM MANAGER. `android help` lists everything.
