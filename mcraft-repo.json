@@ -1,0 +1,13 @@
+{
+    "name": "Azrael's Android mods",
+    "description": "AZ-01 ANDROID OS - become a friendly android with a visor HUD in mcraft.fun",
+    "packages": [
+        {
+            "name": "azrael.android",
+            "version": "1.0.0",
+            "scriptMainUnstable": true,
+            "author": "Azrael",
+            "description": "AZ-01 ANDROID OS - you are an android with a HUD: power, integrity, fuel, compass, scan pulse, night vision, boost. Press K or type 'android on' in chat."
+        }
+    ]
+}
