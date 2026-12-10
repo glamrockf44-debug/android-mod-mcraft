@@ -1,13 +1,13 @@
 {
     "name": "Azrael's Android mods",
-    "description": "AZ-01 ANDROID OS - become a friendly android with a visor HUD in mcraft.fun",
+    "description": "AZ-01 ANDROID OS - become a friendly android with a visor HUD and a SYSTEM MANAGER desktop in mcraft.fun",
     "packages": [
         {
             "name": "azrael.android",
-            "version": "1.0.0",
+            "version": "2.0.0",
             "scriptMainUnstable": true,
             "author": "Azrael",
-            "description": "AZ-01 ANDROID OS - you are an android with a HUD: power, integrity, fuel, compass, scan pulse, night vision, boost. Press K or type 'android on' in chat."
+            "description": "AZ-01 ANDROID OS 2.0 - 128 features: visor HUD, power that runs out (you freeze when off!), scan pulse, night vision, boost, glide, waypoints, and a SYSTEM MANAGER desktop with 19 apps (notes, paint, music box, snake...). Press K to boot, L for System Manager."
         }
     ]
 }
